@@ -17,7 +17,7 @@ Jenkins is set up as a Continuous Integration (CI) server and accessed via publi
    - HTTP (80)
    - HTTPS (443)
 5. Launch instance
-![](./1.png)
+![](./Image/1.png)
 ---
 
 ## Step 2: Connect to EC2
@@ -62,7 +62,7 @@ sudo tee /etc/apt/sources.list.d/jenkins.list > /dev/null
 sudo apt update
 sudo apt install jenkins -y
 ```
-![](./2.png)
+![](./Image/2.png)
 ---
 
 ##  Step 5: Start and Check Jenkins
@@ -77,7 +77,7 @@ Expected Output:
 ```
 Active: active (running)
 ```
-![](./2.png)
+![](./Image/2.png)
 ---
 
 ##  Step 6: Unlock Jenkins
@@ -93,9 +93,9 @@ Get initial admin password:
 ```bash
 sudo cat /var/lib/jenkins/secrets/initialAdminPassword
 ```
-![](./4.png)
+![](./Image/4.png)
 Paste the password in browser.
-![](./5.png)
+![](./Image/5.png)
 ---
 
 ##  Security Group Configuration
@@ -110,14 +110,15 @@ Inbound Rules:
 | HTTPS      | 443  | 0.0.0.0/0  |
 
 ---
-![](./3.png)
+![](./Image/3.png)
 ## Verification
 
 - Jenkins service status: Running
 - Browser access successful
 - Jenkins dashboard accessible
 - Test job created and executed successfully
-![](./6.png)
+![](./Image/6.png)
+![](./Image/7.png)
 ---
 
 ## Key Learnings
